@@ -53,7 +53,7 @@ I am an Electrical Engineer with a Master's degree in Smart Grids and Buildings 
 
 | Project | What I worked on | Main result |
 |---|---|---|
-| [Improvement of DC Microgrid Control – Application to Schneider Electric’s Solaris Demonstrator](projects/dc-microgrid-adaptive-droop/README.md) | Master's thesis: EMS, adaptive droop control and PLC for a 700 V DC microgrid, tested in real time with OPAL-RT | Better use of the batteries, and less EV charging power cut than with fixed droop |
+| [Improvement of DC Microgrid Control – Application to Schneider Electric’s Solaris Demonstrator](projects/improvement-of-dc-microgrid-control/README.md) | Master's thesis: EMS, adaptive droop control and PLC for a 700 V DC microgrid, tested in real time with OPAL-RT | Better use of the batteries, and less EV charging power cut than with fixed droop |
 | [Optimal Management and Design of Microgrids](projects/microgrid-optimal-management/README.md) | Energy management system (EMS) for PV, battery and grid, with linear programming in MATLAB | Daily cost of €0.57, compared with about €0.9 with PV only |
 | [Integrated Management and Design](projects/microgrid-integrated-design/README.md) | Best size of PV and battery for a house, with bi-level optimization and EMS in MATLAB | Energy cost about 30 % lower than grid only, for a typical summer day |
 | [Study MVDC microgrid-based solutions to enhance self-consumption and the resilience of critical railway infrastructure during power outages or disturbances of the PV production](projects/mvdc-railway-microgrid/README.md) | Internship at HES-SO Valais-Wallis: linear PV along a 5 km railway, voltage calculation and Simulink model | Voltage within 3 %; part of the work continued in a journal article |
