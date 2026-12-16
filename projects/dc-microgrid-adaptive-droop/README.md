@@ -1,6 +1,6 @@
 # Improvement of DC Microgrid Control – Application to Schneider Electric’s Solaris Demonstrator
 
-Master's thesis, March to August 2026, with HES-SO Valais-Wallis (Switzerland) and Schneider Electric (France). Non-confidential thesis.
+Master's thesis, March to August 2026, with HES-SO Valais-Wallis (Switzerland) and Schneider Electric (France).
 
 ## Problem
 
