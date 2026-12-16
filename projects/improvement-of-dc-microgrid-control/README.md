@@ -2,6 +2,18 @@
 
 Master's thesis, March to August 2026, with HES-SO Valais-Wallis (Switzerland) and Schneider Electric (France).
 
+## Abstract
+
+DC microgrids enable the integration of photovoltaic (PV) generation, battery energy storage systems (BESS), electric vehicle (EV) chargers, the utility grid, and other distributed energy resources through a common DC bus. Their operation requires continuous power balancing and DC bus voltage regulation under variations in generation and load demand. Decentralized droop control provides autonomous power regulation based on predefined droop operating points. However, these operating points remain fixed during operation and therefore cannot be dynamically adapted according to time-varying Energy Management System (EMS) information and objectives.
+
+This thesis develops, implements, and validates a hierarchical adaptive droop control method that integrates EMS power setpoints with decentralized droop control. The EMS determines the BESS and Active Front End (AFE) power setpoints, while the secondary control converts these setpoints into voltage shifts that adapt the corresponding droop operating points while preserving the initial droop gains. The local droop controllers remain continuously active, preserving autonomous decentralized operation. When no EMS-based voltage shift is applied, the microgrid operates using the predefined decentralized droop settings. The proposed method is implemented in the Schneider Electric Solaris DC microgrid model, which integrates PV generation, nine BESS units, six EV chargers, and the utility grid through an Interlink (ILC) converter.
+
+The proposed method is evaluated over a 24-hour simulation period in MATLAB/Simulink and compared with conventional decentralized droop control. The simulation results show that hierarchical adaptive droop control enables battery charging during low-tariff periods and improves the utilization of stored energy during periods of high EV charging demand, reducing EV charging curtailment while maintaining the instantaneous microgrid power balance.
+
+Finally, the control architecture is implemented and validated in real time using an M580 PLC-based OPAL-RT Hardware-in-the-Loop (HIL) test bench with Modbus TCP/IP communication. The real-time results closely match the MATLAB/Simulink simulation results, with minor differences mainly due to communication delays between the M580 PLC and the OPAL-RT real-time simulator.
+
+**Keywords:** DC microgrid; decentralized droop control; hierarchical adaptive droop control; energy management system; programmable logic controller (PLC); hardware-in-the-loop (HIL).
+
 ## Problem
 
 In a DC microgrid, droop control lets each converter share power by itself, using only the DC bus voltage. It is robust, but its settings are fixed. It cannot use information such as the electricity price or the expected EV charging. How can an energy management system (EMS) guide the microgrid without losing this local control?
