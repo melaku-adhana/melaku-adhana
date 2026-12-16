@@ -14,7 +14,9 @@ I design and test control and energy management systems for microgrids with sola
 - **Teaching:** four years as an assistant lecturer in power systems and power electronics
 - **Languages:** English (professional), French (B1), Amharic and Tigrigna (native)
 
-**Open to:** PhD positions and engineering roles in microgrids, energy management, power systems, power electronics and battery storage.
+**Open to:** PhD positions and engineering roles in microgrids, PV, energy management, power systems, power electronics and battery storage.
+
+**Also interested in:** data centers and their impact on the electricity grid.
 
 ## Technical skills
 
