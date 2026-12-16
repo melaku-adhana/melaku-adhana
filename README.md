@@ -1,4 +1,4 @@
-![Melaku ADHANA, electrical engineer: microgrid control, energy management and power electronics](assets/banner.svg)
+![Melaku ADHANA, electrical engineer: microgrids, energy management, power systems and power electronics](assets/banner.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Melaku_Adhana-0A66C2?style=flat-square)](https://www.linkedin.com/in/melaku5/)
 [![Email](https://img.shields.io/badge/Email-melaku.adhena%40gmail.com-B23A48?style=flat-square)](mailto:melaku.adhena@gmail.com)
@@ -14,7 +14,7 @@ I design and test control and energy management systems for microgrids with sola
 - **Teaching:** four years as an assistant lecturer in power systems and power electronics
 - **Languages:** English (professional), French (B1), Amharic and Tigrigna (native)
 
-**Open to:** PhD positions and engineering roles in microgrids, smart grids, battery storage and power electronics.
+**Open to:** PhD positions and engineering roles in microgrids, energy management, power systems, power electronics and battery storage.
 
 ## Technical skills
 
