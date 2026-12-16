@@ -18,6 +18,14 @@ Finally, the control architecture is implemented and validated in real time usin
 
 In a DC microgrid, droop control lets each converter share power by itself, using only the DC bus voltage. It is robust, but its settings are fixed. It cannot use information such as the electricity price or the expected EV charging. How can an energy management system (EMS) guide the microgrid without losing this local control?
 
+## Objectives
+
+- Develop a simple rule-based EMS to determine the BESS and AFE power setpoints based on energy management objectives, PV and EV forecasts, electricity tariffs, and system constraints.
+- Develop a hierarchical adaptive droop control method by integrating the EMS, an added secondary control layer, and the updated decentralized adaptive droop control.
+- Implement the proposed method in MATLAB/Simulink.
+- Compare its performance with the conventional decentralized droop control.
+- Implement the control in a PLC and validate it using a PLC-based OPAL-RT HIL implementation.
+
 ## System
 
 Simulink model of the 700 V DC microgrid, provided by Schneider Electric:
