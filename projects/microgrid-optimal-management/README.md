@@ -1,6 +1,6 @@
 # Optimal Management and Design of Microgrids
 
-Course: Microgrids, SmartGrids, SuperGrids. Grenoble INP - Ense3, February 2026. Team of two students.
+Course: Microgrids, SmartGrids, SuperGrids. Grenoble INP - Ense3, February 2026. Team project with Henok Diress.
 
 ## Problem
 
@@ -27,6 +27,12 @@ A low-voltage microgrid has a residential load, solar PV, a battery and a grid c
 
 - The EMS uses about 1.21 battery cycles per day. Allowing more cycles gives no extra saving.
 - Below one cycle per day, the limit becomes active and the cost increases. This shows the trade-off between cost and battery ageing.
+
+## Code
+
+[EMS_Connected.m](code/EMS_Connected.m): MATLAB code of the EMS. It needs the Optimization Toolbox.
+
+To run it, keep `EMS_Connected.m` and [InputData_Day.xlsx](code/InputData_Day.xlsx) in the same folder. This Excel file is only an example with invented values, so the costs will be different from the results above.
 
 ## Limits
 

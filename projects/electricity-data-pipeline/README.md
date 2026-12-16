@@ -1,8 +1,8 @@
 # Machine Learning Project 1 - Electricity Data Pipeline
 
-Course project. Grenoble INP - Ense3, November 2025. Team of two students.
+Course project. Grenoble INP - Ense3, November 2025. Team project with Anmol Malhotra.
 
-Code: [project repository on the university GitLab](https://gricad-gitlab.univ-grenoble-alpes.fr/malhorta/ml_sp_malhotra_adhana)
+**Code:** [my corrected version in Python](https://github.com/melaku-adhana/electricity-data-pipeline) | [original team project on the university GitLab](https://gricad-gitlab.univ-grenoble-alpes.fr/malhorta/ml_sp_malhotra_adhana)
 
 ## Problem
 
