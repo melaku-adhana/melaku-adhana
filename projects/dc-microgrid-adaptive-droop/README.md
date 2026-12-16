@@ -31,6 +31,17 @@ If the EMS sends no voltage shift, the microgrid returns to its normal droop set
 
 Comparison over 24 hours between fixed droop (DD) and adaptive droop (AD):
 
+**Power balance**
+
+![Power balance over 24 hours with fixed droop (top) and adaptive droop (bottom)](figures/power_balance.png)
+
+*AFE: grid converter. BESS: batteries. Negative BESS power means that the batteries are charging.*
+
+- **Fixed droop:** the batteries do not charge at night. They run out of energy during the EV peak, and the EV charging power is cut between about 11 h and 13 h
+- **Adaptive droop:** the batteries charge from the grid at night, when electricity is cheap (0 h to 3 h and after 21 h), then supply the EV chargers during the day
+
+**Battery state of charge and DC bus voltage**
+
 ![Battery state of charge and DC bus voltage with fixed and adaptive droop](figures/soc_and_voltage.png)
 
 - The batteries charge when electricity is cheap, so more energy is ready for the EV charging peak
