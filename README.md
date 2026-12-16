@@ -37,7 +37,7 @@ I design and test control and energy management systems for microgrids with sola
 ![PowerFactory](https://img.shields.io/badge/PowerFactory-A61E4D?style=for-the-badge)
 ![Modicon](https://img.shields.io/badge/Schneider_Modicon_PLC-2B8A3E?style=for-the-badge)
 
-- **Control:** energy management systems (EMS), droop and adaptive control, cascaded PI, state-space modelling
+- **Control:** energy management systems (EMS), hierarchical adaptive droop control, cascaded PI, state-space modelling
 - **Optimization and data:** linear programming, Pyomo, Pandas, Scikit-learn, time-series analysis
 - **Power systems:** load flow (Newton-Raphson), short-circuit calculation, voltage control, network reconfiguration
 - **Energy systems:** PV, battery storage, EV charging, MVDC networks
