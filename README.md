@@ -36,12 +36,15 @@ I am an Electrical Engineer with a Master's degree in Smart Grids and Buildings 
 ![OPAL-RT](https://img.shields.io/badge/OPAL--RT_HIL-0B7285?style=for-the-badge)
 ![PowerFactory](https://img.shields.io/badge/PowerFactory-A61E4D?style=for-the-badge)
 ![Modicon](https://img.shields.io/badge/Schneider_Modicon_PLC-2B8A3E?style=for-the-badge)
+![PVsyst](https://img.shields.io/badge/PVsyst-E08E0B?style=for-the-badge)
+![HOMER](https://img.shields.io/badge/HOMER-2C5F8A?style=for-the-badge)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-B3261E?style=for-the-badge)
 
 - **Control:** energy management systems (EMS), hierarchical adaptive droop control, cascaded PI, state-space modelling
 - **Optimization and data:** linear programming, Pyomo, Pandas, Scikit-learn, time-series analysis
 - **Power systems:** load flow (Newton-Raphson), short-circuit calculation, voltage control, network reconfiguration
 - **Energy systems:** PV, battery storage, EV charging, MVDC networks
-- **Modelling and design:** digital twin, PVsyst, HOMER
+- **Modelling and design:** digital twin, PVsyst, HOMER, AutoCAD
 - **Automation:** Modbus TCP/IP, EtherNet/IP, PLC
 
 ---
