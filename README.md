@@ -41,6 +41,7 @@ I design and test control and energy management systems for microgrids with sola
 - **Optimization and data:** linear programming, Pyomo, Pandas, Scikit-learn, time-series analysis
 - **Power systems:** load flow (Newton-Raphson), short-circuit calculation, voltage control, network reconfiguration
 - **Energy systems:** PV, battery storage, EV charging, MVDC networks
+- **Modelling and design:** digital twin, PVsyst, HOMER
 - **Automation:** Modbus TCP/IP, EtherNet/IP, PLC
 
 ---
