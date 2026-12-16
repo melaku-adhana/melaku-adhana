@@ -9,7 +9,7 @@
 I design and test control and energy management systems for microgrids with solar PV, batteries and EV charging. I work mainly in MATLAB/Simulink and Python, and I have validated controllers in real time with Hardware-in-the-Loop (OPAL-RT).
 
 - **MSc in Electrical Engineering for Smart Grids and Buildings**, Grenoble INP - Ense3 (2026)
-- **BSc in Electrical Power Engineering**, Mekelle University (2019)
+- **BSc in Electrical and Computer Engineering, Stream of Electrical Power Engineering**, Mekelle University (2019)
 - **Master's thesis** with HES-SO Valais-Wallis and Schneider Electric: hierarchical control of a 700 V DC microgrid, with adaptive droop control, PLC-based secondary control and an energy management system
 - **Teaching:** four years as an assistant lecturer in power systems and power electronics
 - **Languages:** English (professional), French (B1), Amharic and Tigrigna (native)
