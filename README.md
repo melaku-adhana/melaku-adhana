@@ -1,10 +1,18 @@
-![Melaku ADHANA, electrical engineer: microgrids, energy management, power systems and power electronics](assets/banner.svg)
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Melaku_Adhana-0A66C2?style=flat-square)](https://www.linkedin.com/in/melaku5/)
-[![Email](https://img.shields.io/badge/Email-melaku.adhena%40gmail.com-B23A48?style=flat-square)](mailto:melaku.adhena@gmail.com)
-![Based in](https://img.shields.io/badge/Based_in-Grenoble,_France-1B5E20?style=flat-square)
+![Melaku ADHANA, electrical engineer: microgrids, PV, energy management, power systems and power electronics](assets/banner.svg)
 
-## About me
+![Microgrid control and energy management, solar PV, battery storage, EV charging, power systems, power electronics, real-time testing](assets/typing.svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Melaku_Adhana-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/melaku5/)
+[![Email](https://img.shields.io/badge/Email-melaku.adhena%40gmail.com-B23A48?style=for-the-badge)](mailto:melaku.adhena@gmail.com)
+![Based in](https://img.shields.io/badge/Based_in-Grenoble,_France-1B5E20?style=for-the-badge)
+
+</div>
+
+---
+
+## 👋 About me
 
 I design and test control and energy management systems for microgrids with solar PV, batteries and EV charging. I work mainly in MATLAB/Simulink and Python, and I have validated controllers in real time with Hardware-in-the-Loop (OPAL-RT).
 
@@ -14,18 +22,20 @@ I design and test control and energy management systems for microgrids with sola
 - **Teaching:** four years as an assistant lecturer in power systems and power electronics
 - **Languages:** English (professional), French (B1), Amharic and Tigrigna (native)
 
-**Open to:** PhD positions and engineering roles in microgrids, PV, energy management, power systems, power electronics and battery storage.
+🚀 **Open to:** PhD positions and engineering roles in microgrids, PV, energy management, power systems, power electronics and battery storage.
 
-**Also interested in:** data centers and their impact on the electricity grid.
+💡 **Also interested in:** data centers and their impact on the electricity grid.
 
-## Technical skills
+---
 
-![MATLAB](https://img.shields.io/badge/MATLAB%2FSimulink-1B5E20?style=flat-square)
-![Python](https://img.shields.io/badge/Python-1B5E20?style=flat-square)
-![Pyomo](https://img.shields.io/badge/Pyomo-1B5E20?style=flat-square)
-![OPAL-RT](https://img.shields.io/badge/OPAL--RT_HIL-1B5E20?style=flat-square)
-![PowerFactory](https://img.shields.io/badge/PowerFactory-1B5E20?style=flat-square)
-![Modicon](https://img.shields.io/badge/Schneider_Modicon_PLC-1B5E20?style=flat-square)
+## 🛠️ Technical skills
+
+![MATLAB](https://img.shields.io/badge/MATLAB%2FSimulink-D95F0E?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pyomo](https://img.shields.io/badge/Pyomo-5B4B8A?style=for-the-badge)
+![OPAL-RT](https://img.shields.io/badge/OPAL--RT_HIL-0B7285?style=for-the-badge)
+![PowerFactory](https://img.shields.io/badge/PowerFactory-A61E4D?style=for-the-badge)
+![Modicon](https://img.shields.io/badge/Schneider_Modicon_PLC-2B8A3E?style=for-the-badge)
 
 - **Control:** energy management systems (EMS), droop and adaptive control, cascaded PI, state-space modelling
 - **Optimization and data:** linear programming, Pyomo, Pandas, Scikit-learn, time-series analysis
@@ -33,7 +43,9 @@ I design and test control and energy management systems for microgrids with sola
 - **Energy systems:** PV, battery storage, EV charging, MVDC networks
 - **Automation:** Modbus TCP/IP, EtherNet/IP, EcoStruxure Control Expert
 
-## Projects
+---
+
+## ⚡ Projects
 
 | Project | What I worked on | Main result |
 |---|---|---|
@@ -52,7 +64,9 @@ The course projects were done in teams of two or three students.
 
 **Other projects:** bidirectional DC-DC converter for battery storage (MATLAB/Simulink), multi-source microgrid dynamics (state-space models), PV-battery energy management (Python/Pyomo) and analysis of energy consumption in the Alpes region (Python).
 
-## Publications
+---
+
+## 📄 Publications
 
 - B. Guo, **M. Adhana**, D. Blatter, J. Pouget, B. Beuchat, "Layout Design and Network Modeling of Linear PV Power Plant with MVDC Architecture," *Energies*, vol. 19, no. 14, 3231, 2026. [doi:10.3390/en19143231](https://doi.org/10.3390/en19143231)
 - B. Guo, D. Blatter, J. Pouget, **M. Adhana**, J. Scuderi, T. Meier, "Linear PV Power Plant Integration into Electrical Railway Microgrid via MVDC Architecture," CIGRE Session 2026, Paris.
