@@ -24,6 +24,14 @@ Part of this work was developed further in a journal article, where I contribute
 
 B. Guo, **M. Adhana**, D. Blatter, J. Pouget, B. Beuchat, "Layout Design and Network Modeling of Linear PV Power Plant with MVDC Architecture," *Energies*, vol. 19, no. 14, 3231, 2026. [doi:10.3390/en19143231](https://doi.org/10.3390/en19143231)
 
+**Result from the article: voltage rise along the MVDC cable, for three cable sizes**
+
+![Voltage rise along the MVDC cable for 50, 95 and 160 mm2 cables](figures/voltage_along_cable.png)
+
+*Figure 9 of the article, by B. Guo et al., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+At 20 kV, a copper cable of 95 mm² keeps the voltage rise below the recommended limit of 3 %, so this size was selected. With 50 mm², the rise is above 5 %.
+
 The internship report and models are not published here.
 
 [Back to profile](../../README.md)

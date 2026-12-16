@@ -22,6 +22,8 @@ The data is the national electricity balance of the Enedis distribution network,
 
 ## Results
 
+![Highest PV power each summer in France, 2021 to 2025](figures/pv_summer_peak.png)
+
 - The highest PV power in summer more than doubled, from about 7.8 GW in 2021 to about 17.7 GW in 2025 (values read from the charts)
 - PV follows a clear yearly cycle with its peak in spring and summer, while wind is higher in autumn and winter
 - The pipeline continues when a request fails, and saves an empty file for that day

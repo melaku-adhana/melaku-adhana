@@ -14,7 +14,9 @@ Comparison of voltage regulation strategies on a 5-bus 63/225 kV transmission sy
 | Transformer 2 tap +10 % | 0.890 |
 | Capacitor bank, 0.52 pu | 1.000 |
 
-The capacitor bank was the most effective solution.
+![Voltage at the load bus for each voltage regulation solution](figures/load_bus_voltage.png)
+
+The capacitor bank was the most effective solution. It is the only one that brings the load voltage back to 1.0 pu.
 
 ## 2. Newton-Raphson load flow
 
